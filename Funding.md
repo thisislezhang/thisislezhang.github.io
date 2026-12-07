@@ -7,6 +7,7 @@ modified: 3-10-2024
 comments: false
 ---
 
+<!--
 * MRC Proximity to Discovery and Impact fund (26/27)
 * UoB QR Research and Knowledge Exchange Fund (26/27)
 * UoB Horizon Europe Development Grant (25/26) 
@@ -17,6 +18,7 @@ comments: false
 * UoB Research Kick Starter Grant #1 (24/25) 
 * EPSRC DTP PhD Studentship (24/25) 
 * EPSRC DTP Summer Studentship (24/25) 
+-->
 
 
 
